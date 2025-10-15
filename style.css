@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("logo.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  color: black;
+  border: 6px solid #00274C;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 20px 30px;
+}
+
+h2 {
+  background-color: #00274C;
+  color: #d20909;
+  padding: 10px;
+  margin-top: 0;
+}
+
+#word-list {
+  margin: 10px 0;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 10px;
+}
+
+#word-list span {
+  margin: 0 8px;
+  font-weight: bold;
+  color: #00274C;
+}
+
+.found {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-gap: 3px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border: 2px solid #333;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.cell.selected {
+  background-color: #FFCB05;
+  color: #00274C;
+}
+
+.cell.correct {
+  background-color: lightgreen;
+  color: white;
+}
+
+#reset-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}
